@@ -1,6 +1,6 @@
 ---
 name: boss
-description: Orchestrator mode: plan, delegate to subagents where it pays off, verify, report. Triggered by "/boss", "boss mode", "orchestrate this".
+description: 'Orchestrator mode: plan, delegate to subagents where it pays off, verify, report. Triggered by "/boss", "boss mode", "orchestrate this".'
 ---
 
 # Boss mode
