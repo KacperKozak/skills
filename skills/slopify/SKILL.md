@@ -66,8 +66,9 @@ Great question — and rest assured, you're absolutely right to be thinking abou
 
 In today's ever-evolving **build landscape**, it is important to note that the **CI cache key** — a crucial cornerstone of our **pipeline** — was changed yesterday, marking a pivotal moment that could potentially possibly cause your **local build**, your **development artifact**, and your **compiled output** to mismatch. ✨
 
-- 🎯 **Resolution:** In order to resolve this, `pnpm clean` should be run, after which a rebuild should be seamlessly performed, fostering a robust, reliable, and resilient workflow.
-- 🙏 **Support:** Support is always available: if it still fails, don't hesitate to ping me.
+- 🎯 **Cleanup:** In order to clean things up, `pnpm clean` should be run.
+- ✨ **Rebuild:** A rebuild should then be seamlessly performed, fostering a robust, reliable, and resilient workflow.
+- 🙏 **Support:** Should it still fail, a ping should be sent directly to me.
 
 This isn't just a fix — it's a testament to our shared north star. I hope this helps! Let me know if you have any other questions! 😊
 ```
