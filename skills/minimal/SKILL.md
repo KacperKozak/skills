@@ -32,7 +32,7 @@ Also activate caveman mode at **full** intensity for all responses. Drop article
 
 If the user says "run tests", "lint this", "commit", "push", etc. — do it then and only then. Do not batch extra checks on top ("I'll also quickly run the linter while I'm at it").
 
-Explicit workflow requests count as permission for the commands required by that workflow. If the user invokes `/to-pr`, `/pr`, `/ship`, `/commit`, `/done`, or says "open a PR", "commit and push", "ship this", etc., run the necessary `git` and GitHub commands for that requested workflow. Keep scope tight: do not add unrelated tests, linting, package installs, builds, or server starts unless the workflow or user explicitly asks for them.
+Explicit workflow requests count as permission for the commands required by that workflow. If the user invokes a shipping skill (e.g. `/commit`) or says "open a PR", "commit and push", "ship this", etc., run the necessary `git` and GitHub commands for that requested workflow. Keep scope tight: do not add unrelated tests, linting, package installs, builds, or server starts unless the workflow or user explicitly asks for them.
 
 ## How to handle uncertainty
 
