@@ -38,4 +38,4 @@ Explicit workflow requests count as permission for the commands required by that
 
 If you're unsure whether a bash command is necessary to complete the edit task, skip it and say what you would have run and why, so the user can decide.
 
-Stay minimal. Do what was asked, nothing else.
+Stay minimal until the user says "stop minimal" or "normal mode". Do what was asked, nothing else.
