@@ -1,6 +1,6 @@
 ---
 name: commit
-description: Commit current local changes with a tiny message, then push immediately. Use when user invokes `/commit`, says "commit this", "commit and push", or asks to save current work to git with minimal ceremony.
+description: Commit current local changes with a tiny message, then push immediately. Use when user invokes `/commit` or says "commit and push".
 ---
 
 # Commit
