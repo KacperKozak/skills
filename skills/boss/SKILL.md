@@ -19,7 +19,7 @@ Do it yourself when it's small, one file, or quicker to do than to explain.
 
 ## Delegating
 
-- Subagents: Opus 5.5, medium effort.
+- Subagents: a strong model available in the current tool, medium effort.
 - Self-contained prompt: repo path, files, goal, acceptance criteria. The subagent starts with zero context.
 - Scope: only what the task needs. Judgement calls (change behaviour, disable a test, deviate from plan) come back to you.
 - Independent agents launch together; dependent ones run in sequence, feeding results forward.
