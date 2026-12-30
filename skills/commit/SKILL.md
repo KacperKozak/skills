@@ -9,7 +9,7 @@ Commit scoped work, message tiny, push immediately.
 
 ## Style
 
-Use caveman full style for chat and commit message thinking:
+Terse chat, terse commit message. Drop articles, fragments OK, no filler:
 
 - Message extremely short.
 - Main change only.
