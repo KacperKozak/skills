@@ -74,11 +74,12 @@ git push origin <current-branch>
 6. If push rejected because remote is ahead (fetch first / non-fast-forward), rebase and retry:
 
 ```bash
-git pull --rebase origin <current-branch>
+git pull --rebase --autostash origin <current-branch>
 git push origin <current-branch>
 ```
 
-If rebase hits conflicts, abort (`git rebase --abort`), report, stop.
+If rebase hits conflicts, abort (`git rebase --abort`), report, stop. If reapplying the
+autostash conflicts, leave the stash in place, report, stop.
 
 ## Rules
 
