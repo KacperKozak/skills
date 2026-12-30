@@ -41,6 +41,7 @@ Note style — match depth to note kind:
 
 Both kinds:
 
+- no secrets (tokens, passwords, private keys): record where the secret lives, e.g. the env var name
 - prefix with date `## 2026-08-07` heading only if temporal context matters; otherwise append bullet to existing section
 - dedupe: read target file first, update existing bullet if it covers same fact instead of appending
 
