@@ -39,6 +39,7 @@ Fix weather hourly timezone display and add sunrise/sunset metadata to improve i
 git branch --show-current
 git status --short
 git diff
+git diff --cached
 ```
 
 2. Sanity-check the branch. **Never create, switch, or rename a branch here.** Commit on the
@@ -54,7 +55,8 @@ git diff
 
 3. Scope changes:
    - Stage only files belonging to main change.
-   - If unrelated changes exist, leave them unstaged.
+   - If unrelated changes exist, leave them unstaged. Already staged ones: unstage with
+     `git restore --staged <file>`.
    - If mixed changes in same file cannot be separated safely, stop and ask.
    - Note each staged file and one short phrase describing what changed there.
 
@@ -62,6 +64,7 @@ git diff
 
 ```bash
 git add <scoped-files>
+git diff --cached --name-only # must list scoped files only
 git commit -m "<tiny message>"
 ```
 
