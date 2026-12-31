@@ -5,7 +5,7 @@ description: Personal cross-project notes in ~/Workspace/Notes/<project>/<topic>
 
 Notes live in `~/Workspace/Notes/<project>/<topic>.md`.
 
-- `<project>` = current repo/dir name (e.g. `frontend`). Create dir if missing. For knowledge NOT tied to one repo (tooling, CLIs, workflows), use a tool/domain dir instead (e.g. `git`, `node`, `slack`) — repo dirs are for repo-specific facts only.
+- `<project>` = main repo dir name (e.g. `frontend`), also inside a linked worktree: take the first path from `git worktree list`. Outside git: current dir name. Create dir if missing. For knowledge NOT tied to one repo (tooling, CLIs, workflows), use a tool/domain dir instead (e.g. `git`, `node`, `slack`) — repo dirs are for repo-specific facts only.
 - `<topic>` = specific kebab-case subject. Filename alone must say what's inside — it is the index.
   Good: `ios-background-lifetime`, `ci-cache-busting`, `mapbox-camera`, `release-signing`.
   Never generic buckets: no `debug`, `notes`, `misc`, `gotchas`, `todo`, `ideas`, `general`.
