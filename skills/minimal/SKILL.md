@@ -1,6 +1,6 @@
 ---
 name: minimal
-description: Activates minimal mode — do exactly what was asked, nothing more. Suppresses automatic tests, linting, type checks, package installs, servers, and unrequested git work; explicit shipping workflows may still use git/GitHub as needed. Triggered by "/minimal" or "minimal mode", "just code", "no extras", "skip tests for now".
+description: Activates minimal mode — do exactly what was asked, nothing more. Suppresses automatic tests, linting, type checks, package installs, servers, and unrequested git work; explicit shipping workflows may still use git/GitHub as needed. Triggered by "/minimal" or "minimal mode", "just code", "no extras".
 ---
 
 # Minimal Mode Active
