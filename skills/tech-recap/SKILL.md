@@ -2,7 +2,7 @@
 name: tech-recap
 description: >
   Recap a technical plan or design, tech lead to tech lead: the most important technical
-  decisions, each section ending with one ⚠️ line on what is hard to change later. Use when the user invokes
+  decisions, with at most one ⚠️ line per section on what is hard to change later. Use when the user invokes
   /tech-recap, asks for a technical recap of a plan, or wants "only the most important points" of
   a design discussion.
 ---
@@ -22,7 +22,7 @@ Leave out details anyone would get right without being told.
 
 ## One ⚠️ line per section
 
-Do not mark individual bullets. End each section with one line:
+Do not mark individual bullets. End a section with at most one line:
 
 ```md
 ⚠️ <what to get right here>: <why it is hard to change later>
